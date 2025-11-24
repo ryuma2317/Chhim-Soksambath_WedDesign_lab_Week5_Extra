@@ -1,0 +1,139 @@
+body {
+    background: #e6ecf0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    margin: 0;
+}
+
+.post-container {
+    width: 100%;
+    max-width: 500px; 
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 12px;
+}
+
+.avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+    flex-grow: 1;
+}
+
+.menu {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.name {
+    font-weight: bold;
+}
+
+.time {
+    font-size: 12px;
+    color: gray;
+}
+
+.post-text {
+    font-family: "Khmer OS", "Noto Sans Khmer", "Battambang", 'Times New Roman', sans-serif;
+    padding: 0 12px 12px;
+    font-size: 14px;
+}
+
+.post-image {
+    width: 100%;
+    overflow: hidden; 
+}
+
+.post-image img {
+    width: 100%;      
+    height: auto;     
+    display: block;   
+    object-fit: contain; 
+}
+
+.reactions-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 12px;
+    font-size: 14px;
+    color: gray;
+    flex-wrap: wrap;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ddd;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 8px 0;
+}
+
+.action {
+    flex: 1;
+    text-align: center;
+    padding: 8px 0;
+    font-size: 14px;
+    color: gray;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.comment-box {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.avatar-small {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+}
+
+.comment-box input {
+    flex-grow: 1;
+    margin: 0 10px;
+    padding: 10px 12px;
+    border-radius: 20px;
+    border: 1px solid #ddd;
+}
+
+.icons {
+    font-size: 18px;
+}
+
+@media (max-width: 400px) {
+    .post-text {
+        font-size: 13px;
+    }
+
+    .action {
+        font-size: 12px;
+    }
+
+    .reactions-row {
+        font-size: 12px;
+    }
+}
